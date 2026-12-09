@@ -31,7 +31,7 @@ function Scene() {
    <ambientLight intensity={.8}/><pointLight position={[4,3,5]} intensity={22} color="#9FB59A"/><pointLight position={[-5,-2,2]} intensity={14} color="#789575"/>
    <Sparkles count={85} scale={[17,10,9]} size={1.7} speed={.25} color="#4E6B4B"/>
    {nodes.map((n,i)=><mesh key={i} position={n.p}><sphereGeometry args={[n.s,8,8]}/><meshBasicMaterial color={i%3===0?'#4E6B4B':'#789575'} transparent opacity={.65}/></mesh>)}
-   <Orb position={[-4.8,1.7,-2]} scale={.95} speed={.6}/><Orb position={[4.7,-1.7,-1.8]} scale={.62} color="#4E6B4B" speed={.8}/>
+   <Orb position={[6.6,0.9,-2.5]} scale={.75} speed={.6}/><Orb position={[-6.4,-2.9,-1.8]} scale={.62} color="#4E6B4B" speed={.8}/>
    <mesh position={[0,0,-3.8]} rotation={[Math.PI/2,0,0]}><torusGeometry args={[4.6,.006,8,120]}/><meshBasicMaterial color="#789575" transparent opacity={.35}/></mesh>
  </group>;
 }
